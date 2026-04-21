@@ -1,4 +1,3 @@
-## Hi there 👋
 # jangheuk
 # 👋 안녕하세요, 박장혁입니다!
 
